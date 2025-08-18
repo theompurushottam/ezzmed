@@ -5,17 +5,17 @@ export default function ClinicalNetwork() {
   return (
     <section id="network" className="section clinical-network">
       <div className="container">
-        <h2>Reveal Clinical Network (RCN)</h2>
+        <h2>EzzMed (RCN)</h2>
 
         <p className="rcn-lead">
           We prioritize the clinical perspective during software development. Our
-          Reveal Clinical Network bridges the gap between clinicians and
+          EzzMed bridges the gap between clinicians and
           engineering teams, leading to purposeful healthcare solutions.
         </p>
 
         <div className="rcn-grid">
           <article className="rcn-card">
-          <img className="rcn-img" src="https://revealhealthtech.com/wp-content/uploads/2024/02/Untitled-design.png" alt="catalysts" />
+          <img className="rcn-img" src="https://ezzmed.vercel.app/" alt="catalysts" />
             <h3>Innovative Care Catalysts (ICC)</h3>
             <p>
               These are boutique partners that provide industry insights and
@@ -24,7 +24,7 @@ export default function ClinicalNetwork() {
           </article>
 
           <article className="rcn-card">
-          <img className="rcn-img" src="https://revealhealthtech.com/wp-content/uploads/2024/02/1-min.png" alt="advisory" />
+          <img className="rcn-img" src="https://ezzmed.vercel.app/" alt="advisory" />
             <h3>Clinical Advisory Panel (CAP)</h3>
             <p>
               This panel consists of leading clinicians, technologists, and

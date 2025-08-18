@@ -5,7 +5,7 @@ export default function Footer() {
     <footer id="footer" className="footer">
       <div className="container footer-content">
         <div className="footer-col">
-          <h3>Reveal HealthTech</h3>
+          <h3>REzzMed</h3>
           <p>
             Driving healthcare innovation through technology, design, and
             clinical expertise.
@@ -24,14 +24,14 @@ export default function Footer() {
 
         <div className="footer-col">
           <h4>Contact</h4>
-          <p>Email: contact@revealhealthtech.com</p>
-          <p>Phone: +1 (555) 123-4567</p>
-          <p>Address: 123 Health St, Innovation City</p>
+          <p>Email: EzzMed.outreach@gmail.com</p>
+          <p>Phone: +91 9773693380</p>
+          <p>Address: ABESIT Ghaziabad</p>
         </div>
       </div>
 
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} Reveal HealthTech. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} EzzMed. All rights reserved.</p>
       </div>
     </footer>
   );
